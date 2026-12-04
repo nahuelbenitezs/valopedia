@@ -2,11 +2,11 @@
  "source": "https://valorant-api.com",
  "language": "en-US",
  "version": {
-  "version": "13.10.00.5893614",
-  "patch": "13.10",
-  "buildDate": "2026-11-07T00:25:20Z"
+  "version": "13.11.00.6022148",
+  "patch": "13.11",
+  "buildDate": "2026-11-24T00:44:09Z"
  },
- "generatedAt": "2026-11-10T19:51:45.563Z",
+ "generatedAt": "2026-12-04T08:03:17.226Z",
  "items": [
   {
    "id": "41fb69c1-4189-7b37-f117-bcaf1e96f1bf",
@@ -959,7 +959,7 @@
     {
      "key": "Q",
      "name": "Blast Pack",
-     "description": "INSTANTLY throw a destructible Blast Pack that sticks to surfaces that fully arms after a delay. REACTIVATE to detonate, knocking away anything hit.\n\nIf fully armed, Blast Pack will also deal damage to enemies.",
+     "description": "INSTANTLY throw a destructible Blast Pack that sticks to surfaces and fully arms after a delay. REACTIVATE to detonate, knocking away anything hit.\n\nIf fully armed, Blast Pack will also deal damage to enemies.",
      "icon": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ability1/displayicon.png"
     },
     {

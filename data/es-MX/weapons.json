@@ -2,11 +2,11 @@
  "source": "https://valorant-api.com",
  "language": "es-MX",
  "version": {
-  "version": "13.10.00.5893614",
-  "patch": "13.10",
-  "buildDate": "2026-11-07T00:25:20Z"
+  "version": "13.11.00.6022148",
+  "patch": "13.11",
+  "buildDate": "2026-11-24T00:44:09Z"
  },
- "generatedAt": "2026-11-10T19:51:45.563Z",
+ "generatedAt": "2026-12-04T08:03:17.226Z",
  "items": [
   {
    "id": "29a0cfab-485b-f5d5-779a-b59f85e204a8",
@@ -535,10 +535,10 @@
    "cost": 2900,
    "icon": "https://media.valorant-api.com/weapons/8db0a1bf-4a50-832a-4566-faaaa6d250ca/displayicon.png",
    "stats": {
-    "fireRate": 6.5,
+    "fireRate": 7,
     "magazine": 18,
     "reload": 2.5,
-    "wallPenetration": "Medium",
+    "wallPenetration": "High",
     "damage": [
      {
       "from": 0,

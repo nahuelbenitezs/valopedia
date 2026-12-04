@@ -2,11 +2,11 @@
  "source": "https://valorant-api.com",
  "language": "en-US",
  "version": {
-  "version": "13.10.00.5893614",
-  "patch": "13.10",
-  "buildDate": "2026-11-07T00:25:20Z"
+  "version": "13.11.00.6022148",
+  "patch": "13.11",
+  "buildDate": "2026-11-24T00:44:09Z"
  },
- "generatedAt": "2026-11-10T19:51:45.563Z",
+ "generatedAt": "2026-12-04T08:03:17.226Z",
  "items": [
   {
    "id": "224b0a95-48b9-f703-1bd8-67aca101a61f",

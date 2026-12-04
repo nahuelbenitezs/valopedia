@@ -2,11 +2,11 @@
  "source": "https://valorant-api.com",
  "language": "es-MX",
  "version": {
-  "version": "13.10.00.5893614",
-  "patch": "13.10",
-  "buildDate": "2026-11-07T00:25:20Z"
+  "version": "13.11.00.6022148",
+  "patch": "13.11",
+  "buildDate": "2026-11-24T00:44:09Z"
  },
- "generatedAt": "2026-11-10T19:51:45.563Z",
+ "generatedAt": "2026-12-04T08:03:17.226Z",
  "items": [
   {
    "id": "41fb69c1-4189-7b37-f117-bcaf1e96f1bf",
@@ -959,7 +959,7 @@
     {
      "key": "Q",
      "name": "Paquete Explosivo",
-     "description": "Lanza AL INSTANTE un Paquete Explosivo destructible que se adhiere a las superficies y se activa por completo tras un breve lapso. REACTIVA para detonar y repeler todo lo que impacte.\n\nSi se arma por completo, el Paquete Explosivo también infligirá daño a los enemigos.",
+     "description": "Lanza AL INSTANTE un Paquete Explosivo destructible que se adhiere a las superficies y se arma por completo tras un breve lapso. REACTIVA para detonar y repeler todo lo que impacte.\n\nSi se arma por completo, el Paquete Explosivo también infligirá daño a los enemigos.",
      "icon": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ability1/displayicon.png"
     },
     {
